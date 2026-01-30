@@ -1,0 +1,39 @@
+# Core ML Libraries
+torch>=2.0.0
+torchvision
+torchaudio
+
+# TransformerLens for mechanistic interpretability
+transformer-lens>=1.0.0
+
+# Hugging Face ecosystem
+transformers>=4.30.0
+accelerate>=0.20.0
+datasets
+
+# Numerical and data processing
+numpy>=1.24.0
+pandas>=2.0.0
+einops
+
+# Visualization
+plotly>=5.14.0
+matplotlib
+seaborn
+
+# Jupyter and interactive
+jupyter
+ipython
+ipywidgets
+
+# Utilities
+tqdm
+wandb
+pyyaml
+
+# For model downloading and caching
+huggingface-hub
+safetensors
+
+# Type checking and development
+typing-extensions
